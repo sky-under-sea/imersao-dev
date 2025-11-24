@@ -4,7 +4,7 @@
 
 O Portal One é uma aplicação web moderna e responsiva focada em agrupar notícias do universo gamer, uma biblioteca de informações sobre jogos e uma área de entretenimento interativo.
 
-A interface é inspirada na estética futurista e limpa do jogo Overwatch, utilizando formas geométricas, cores vibrantes sobre fundos escuros e uma navegação fluida.
+A interface é inspirada na estética futurista e limpa, utilizando formas geométricas, cores vibrantes sobre fundos escuros e uma navegação fluida.
 
 🛠 Tech Stack
 
@@ -18,7 +18,7 @@ JSON: Base de dados local para a lista de jogos.
 
 API Externa: Integração via rss2json para notícias em tempo real.
 
-🎨 Identidade Visual (Estilo Overwatch)
+🎨 Identidade Visual
 
 O design deve evocar tecnologia e dinamismo.
 
@@ -30,7 +30,7 @@ Fundo Principal: #282c34 (Cinza Gunmetal Escuro)
 
 Painéis/Cards: #3a3f4b com opacidade ou blur.
 
-Acento Primário (Ação): #f99e1a (Laranja Overwatch)
+Acento Primário (Ação): #f99e1a (Laranja)
 
 Acento Secundário (Info): #40c4ff (Azul Neon)
 
@@ -68,7 +68,7 @@ Fase 1: Estruturação (HTML)
 
 Fase 2: Estilização (CSS)
 
-[ ] Implementar a paleta de cores "Overwatch".
+[ ] Implementar a paleta de cores.
 
 [ ] Criar o layout responsivo: Sidebar fixa na esquerda em Desktop, Menu "Hambúrguer" ou abas inferiores no Mobile.
 
