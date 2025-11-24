@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal One - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@400;600&display=swap">
+</head>
+<body>
+    <header class="main-header">
+        <a href="#" id="logo-link" style="text-decoration: none;">
+            <div class="logo">P<span class="logo-accent">O</span>RTAL ONE</div>
+        </a>
+        <div class="header-actions">
+            <input type="text" id="search-input" placeholder="Buscar em todo o portal...">
+            <button id="search-button">Buscar</button>
+        </div>
+        <button class="mobile-menu-button" aria-label="Abrir menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <nav class="main-nav">
+                <a href="#" class="nav-link active" data-target="news">Últimas Notícias</a>
+                <a href="#" class="nav-link" data-target="library">Biblioteca de Jogos</a>
+                <a href="#" class="nav-link" data-target="arena">Arena (Mini-game)</a>
+                <a href="#" class="nav-link" data-target="settings">Configurações</a>
+            </nav>
+            <div class="sidebar-links-section">
+                <h3 class="sidebar-section-title">Links Úteis</h3>
+                <a href="https://www.alura.com.br" target="_blank" class="nav-link external-link alura-link">
+                    <span class="link-text">Alura</span>
+                </a>
+                <a href="https://gemini.google.com" target="_blank" class="nav-link external-link gemini-link">
+                    <span class="link-text">Google Gemini</span>
+                </a>
+            </div>
+        </aside>
+
+        <main class="content-area">
+            <div class="content-wrapper">
+                <section id="news" class="content-section active">
+                    <h2>Últimas Notícias</h2>
+                    <div class="news-container">
+                        <!-- Cards de notícias serão inseridos aqui pelo JS -->
+                    </div>
+                </section>
+
+                <section id="library" class="content-section">
+                    <h2>Biblioteca de Jogos</h2>
+                    <div class="game-library-container">
+                        <!-- Cards de jogos serão inseridos aqui pelo JS -->
+                    </div>
+                </section>
+
+                <section id="arena" class="content-section">
+                    <h2>Arena</h2>
+                    <iframe src="Arena/index.html" style="width: 100%; height: 80vh; border: none;" title="Arena Mini-Game"></iframe>
+                </section>
+
+                <section id="settings" class="content-section">
+                    <h2>Configurações</h2>
+                    <p style="font-size: 1.2rem; text-align: center; margin-top: 2rem;">
+                        APRENDER NA <a href="https://www.alura.com.br" target="_blank" style="color: var(--accent-orange);">Alura</a> COM IA GOOGLE <a href="https://gemini.google.com" target="_blank" style="color: var(--accent-blue-neon);">Gemini</a>
+                    </p>
+                </section>
+            </div>
+
+            <aside id="detail-panel" class="detail-panel">
+                <!-- Conteúdo dinâmico do jogo selecionado será inserido aqui -->
+            </aside>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

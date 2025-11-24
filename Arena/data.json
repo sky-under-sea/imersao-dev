@@ -1,0 +1,39 @@
+{
+    "classes": {
+        "Guerreiro": {
+            "hp": 200,
+            "damage": 15,
+            "attackSpeed": 1.0,
+            "attackRange": 60,
+            "speed": 200
+        },
+        "Mago": {
+            "hp": 80,
+            "damage": 35,
+            "attackSpeed": 0.8,
+            "attackRange": 150,
+            "speed": 180
+        },
+        "Arqueiro": {
+            "hp": 100,
+            "damage": 12,
+            "attackSpeed": 1.5,
+            "attackRange": 350,
+            "speed": 220
+        }
+    },
+    "monsters": {
+        "Goblin": {
+            "hp": 50,
+            "damage": 6,
+            "speed": 120,
+            "xp": 5
+        },
+        "Orc": {
+            "hp": 100,
+            "damage": 15,
+            "speed": 90,
+            "xp": 10
+        }
+    }
+}

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arena</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="main-menu" style="display: block;">
+        <h1>Arena</h1>
+        <p>Escolha sua classe:</p>
+        <div id="class-selection">
+            <button class="class-btn" data-class="Guerreiro">Guerreiro</button>
+            <button class="class-btn" data-class="Mago">Mago</button>
+            <button class="class-btn" data-class="Arqueiro">Arqueiro</button>
+        </div>
+        <button id="start-game-btn">Iniciar Jogo</button>
+    </div>
+    <div id="game-container" style="display: none;">
+        <canvas id="gameCanvas"></canvas>
+        <div id="game-over-menu" style="display: none;">
+            <h2>Fim de Jogo</h2>
+            <p>Você foi derrotado!</p>
+            <button id="restart-btn">Voltar ao Menu</button>
+        </div>
+    </div>
+    <script src="js/game.js"></script>
+</body>
+</html>
